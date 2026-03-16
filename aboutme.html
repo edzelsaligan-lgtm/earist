@@ -1,0 +1,252 @@
+<html>
+
+    <head>
+        <title>About Me</title>
+    </head>
+    
+    <body id="body">
+        
+        <center>
+            
+        <!--start of navigation buttons-->
+       
+        <table id="Top">
+        <tr align="Center">
+         
+            <td id="navbuttons"><a href="#About"><font size="4">About </font></a></td>
+            
+            <td id="navbuttons"><a href="#Services"><font size="4">Services </font></a></td>
+            
+            <td id="navbuttons"><a href="#Contact"><font size="4">Contact </font></a></td>
+          </tr>
+        </table>
+        <!--end of navigation button-->    
+   
+        
+            
+            <div class="info1" id="About">
+                    <div class="pic"><img src="me.jpg" width="200px" height="250px"></div>
+        
+                    <center><font size="15">ABOUT MYSELF</font></center>
+                    
+                    <p>My name is Jhon Rey Edzel C. Saligan, 20 years old 
+                    <br>I'm 2nd year college student living in Mambugan, Antipolo City</p>
+                    <p>Currently taking Bachelor Of Indutrial Technology major in Computer Technology
+                    in Eulogio "AMANG" Rodriguez Institute of Science and Technology
+                    </p>
+                    <p>I am a responsible and hardworking individual with strong interest in technology and problem-solving. I am eager to learn new skills, improve my knowledge, and contribute positively to any <br>organization I become part of.</p>
+                   
+               <center>    
+               <font face="Arial">
+                   <a href="#Top">Back on Top</a>
+               </font></center>
+            
+          
+            </div>
+            
+             <div class="info2" id="Services">
+                <center><font size="15">WHAT I DO</font></center>
+                
+                <p> ● Develop and troubleshoot basic software.
+                <br>● Install and configure computer systems and networks.
+                <br>● Design and develop simple POS systems using Visual Basic.
+                <br>● Manage database records and generate automated reports.
+                <br>● Provide technical support for hardware and software issues.
+                <br>● Perform system maintenance and data management.
+                    
+                 </p>
+            <center>
+                <a href="#Top">Back on Top</a>
+            </center>
+            </div>
+            
+             
+<h1 class="contact" id="Contact">Contact Me</h1>
+
+<div class="container">
+
+    <!-- Facebook -->
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        <h3>Facebook</h3>
+        <a href="https://web.facebook.com/j.saligan30" target="_blank">
+            Visit Profile
+        </a>
+    </div>
+
+    <!-- Email -->
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+        <h3>Email</h3>
+        <a href="https://mail.google.com/mail/u/0/#inbox">
+            Send Email
+        </a>
+    </div>
+
+    <!-- Phone -->
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Phone">
+        <h3>Phone</h3>
+        <p>0947 758 1640</p>
+    </div>
+
+</div>
+            <br>    
+             <center>
+                <a href="#Top">Back on Top</a>
+            </center>
+    
+    </center>
+        
+<style>
+           
+        #navbuttons
+        {
+            position: relative;
+            padding: 15px 35px;
+            color: #888;
+            border-radius: 40px;
+            overflow: hidden;
+            transition: color 0.6s;
+            z-index: 1;
+            cursor: pointer;
+        }
+        
+    #navbuttons::before{
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: whitesmoke;
+        clip-path: circle(0% at 50% 50%);
+        transition: clip-path .6s cubic-bezier(0.4, 0, 0.2,1);
+    }
+    
+    #navbuttons:hover{
+        color: #ff6b35;
+        
+    }
+    
+    #navbuttons:hover::before{
+        clip-path: circle(100% at 50% 50%);
+    }
+    
+        #Top
+        {
+            width:70%;
+             
+        }
+
+        #body
+        {
+           font-size: 90%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image:url(images.jpg);
+            height:auto;
+            background-position: center;
+            background-size: cover;
+        }
+
+       .info1
+        {
+            background-color:#1e1e1e;
+            font-size:23;
+            width:65%;
+            height:70%;
+                border-radius: 20px;
+                padding:30px;
+                box-shadow: 5px 5px 5px rgba(0,0,0,5);
+            align-content:center;
+            text-align:left;
+            margin-bottom: 20px;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 10px;
+            color:beige;
+        }
+        
+        .pic
+        {       
+            float: right;
+            margin-top: 80px;
+        }
+       
+      
+        .info2
+        {
+            background-color:#1e1e1e;
+            font-size:23;
+            width:65%;
+            height:55%;
+                border-radius: 20px;
+                padding:30px;
+                box-shadow: 5px 5px 5px rgba(0,0,0,5);
+            align-content:center;
+            text-align:left;
+            margin-bottom: 15px;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 10px;
+            color:whitesmoke;
+        }
+
+
+.contact {
+    color:whitesmoke;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    column-gap: 40px;
+    margin-top: 40px;
+    
+}
+
+.card {
+    background-color: #f5f5f5;
+    width: 220px;
+    padding: 25px;
+    border-radius: 15px;    
+    transition: 0.3s;
+    box-shadow: 5px 5px 5px rgba(0,0,0,5);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.card a {
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+
+.card p {
+    color: red;
+    font-weight: bold;
+}
+    
+html,
+body {
+    scroll-behavior: smooth;
+    scroll-padding-top:90px;
+    }   
+
+    </style>    
+
+    </body>
+
+</html>

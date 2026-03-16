@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login</title>
+    
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Login</h2>
+    
+<!-------error message shown when login fails------------->    
+    <p id="error-message">X Incorrect username or password.</p>
+<form>
+    <div class="input-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="password" placeholder="Enter Username" />
+    </div>
+
+    <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter Password" />
+    </div>
+
+    <label class="remember-me" for="remember"> 
+        <input type="checkbox" id="remember" name="remember" /> Remember me
+    </label>
+
+    <div class="button-group">
+        
+<!-------onclick calls our checkLogin() function below-------->        
+        <button type="button" id="btn-submit" onclick="checkLogin()">Submit</button>
+        <button type="button" id="btn-cancel" onclick="clearForm()">Cancel</button>
+    </div>
+</form>
+</div>
+    
+<!------------CSS design area---------------->
+ <style>
+        /*-- Page Background --*/
+        body {
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin:120px;
+            background-image:url(images.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+         /*-- Gray card in the center--*/
+        .login-container {
+            width: 320px;
+            padding: 40px;
+            background: #1e1e1e;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            text-align: center;
+            
+        }
+        
+        h2 {
+            color: whitesmoke;
+            margin-bottom: 8px;
+            font-size: 28px;
+        }
+     
+        /*--- Error message (hidden by default)---*/
+        #error-message {
+            color: red;
+            font-size: 14px;
+            margin-bottom: 30px;
+            display: none; /*hidden until needed*/
+            text-align: center;
+        }
+         /*-- labels of text & password --*/
+        .input-group {
+            text-align: left;
+            margin-bottom: 20px;
+        
+        }
+        label {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: #888;
+        }
+         /*-- Text & password inputs --*/
+        input[type="text"],
+        input[type="password"] {
+            outline: none;
+            width: 100%;
+            padding: 10px 12px;
+            background: #2a2a2a;
+            border: 2px solid #333;
+            border-radius: 6px;
+            color: white;
+            box-sizing: border-box;
+            transition: border 0.3s;
+        
+        }
+        input[type="text"]:focus,
+        input[type="password"]:focus
+        {
+            border-color: whitesmoke;
+            outline: none;
+        }
+        
+        input:hover{
+            opacity: 0.7;
+        }
+          /*-- remember-me row--*/
+        .remember-me {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            margin-bottom: 25px;
+            cursor: pointer;
+        }
+        .remember-me input { 
+            margin-right: 10px;
+            
+        }
+        /*-- button row--*/
+        .button-group {
+            display: flex;
+            column-gap: 10px;
+        }
+        button {
+            flex: 1;
+            padding: 12px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        
+        #btn-submit {
+            background-color: whitesmoke; color: black;
+        }
+        #btn-cancel {
+            background-color: #333; color: #ccc;
+        }
+        button:hover { 
+            opacity: 0.7; 
+        }
+     
+    </style>
+ 
+        
+    <!-----------Function Area------------------------------>    
+<script>
+    
+    // STEP 1: set your correct username & password here
+    var correctUsername = "admin";
+    var correctPassword = "1234";
+    
+    // STEP 2: this function runs when Submit is clicked
+    
+    function checkLogin (){
+        // Read whatever the user typed into each field
+        var enteredUsername = document.getElementById("username").value;
+        var enteredPassword = document.getElementById("password").value;
+        
+        // Compare what the user typed with the correct values
+        if (enteredUsername === correctUsername && enteredPassword === correctPassword) {
+            // If the username and password is correct, Go to aboutme.html
+            window.location.href = "aboutme.html";
+        } else {
+            // If the username and password is Wrong, Show the error message
+            document.getElementById("error-message").style.display = "block";
+        }
+    }
+    
+    // STEP 3: Cancel button clears the form 
+    function clearForm(){
+        document.getElementById("username").value = "";
+        document.getElementById("password").value = "";
+        document.getElementById("error-message").style.value = "none";
+    }
+
+</script>
+    
+</body>
+</html>
+
